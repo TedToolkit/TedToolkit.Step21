@@ -5,7 +5,7 @@
     <Version>2.0.0</Version>
     <Description>Precompiled ISO/TS 10303-403 AP203 MIM long-form types for TedToolkit.Step21.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageTags>step;iso-10303;ap203;config-control-design</PackageTags>
     <ExpressSchemaId>ap203</ExpressSchemaId>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
