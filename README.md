@@ -58,4 +58,4 @@ The script reads the central ANTLR version, replaces generated parser directorie
 
 ## License
 
-Licensed under the [GNU Lesser General Public License v3.0](COPYING.LESSER). See [COPYING](COPYING) for the full text.
+Licensed under the [MIT License](LICENSE).

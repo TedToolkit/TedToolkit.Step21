@@ -1,5 +1,5 @@
 // Copyright (c) TedToolkit contributors.
-// Licensed under the LGPL-3.0 license. See COPYING and COPYING.LESSER at the repository root.
+// Licensed under the MIT license. See LICENSE at the repository root.
 
 #include <BRepPrimAPI_MakeBox.hxx>
 #include <DESTEP_Parameters.hxx>
