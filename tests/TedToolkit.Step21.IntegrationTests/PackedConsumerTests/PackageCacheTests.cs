@@ -1,7 +1,7 @@
 // -----------------------------------------------------------------------
 // <copyright file="PackageCacheTests.cs" company="TedToolkit">
 // Copyright (c) TedToolkit. All rights reserved.
-// Licensed under the LGPL-3.0 license. See COPYING, COPYING.LESSER file in the project root for full license information.
+// Licensed under the MIT license. See LICENSE file in the project root for full license information.
 // </copyright>
 // -----------------------------------------------------------------------
 
@@ -98,7 +98,7 @@ internal sealed class PackageCacheTests
                 {
                     frameworks = new Dictionary<string, object>
                     {
-                        ["net10.0"] = new
+                        ["net11.0"] = new
                         {
                             dependencies = new Dictionary<string, object>
                             {

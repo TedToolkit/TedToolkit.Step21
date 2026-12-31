@@ -1,7 +1,7 @@
 // -----------------------------------------------------------------------
 // <copyright file="GeneratorHostTests.cs" company="TedToolkit">
 // Copyright (c) TedToolkit. All rights reserved.
-// Licensed under the LGPL-3.0 license. See COPYING, COPYING.LESSER file in the project root for full license information.
+// Licensed under the MIT license. See LICENSE file in the project root for full license information.
 // </copyright>
 // -----------------------------------------------------------------------
 
@@ -108,7 +108,7 @@ public sealed class GeneratorHostTests
                 nullableContextOptions: NullableContextOptions.Enable,
                 specificDiagnosticOptions: new Dictionary<string, ReportDiagnostic>
                 {
-                    // The test host targets net10.0 while the supported runtime asset targets net8.0.
+                    // The test host targets net11.0 while the supported runtime asset targets net8.0.
                     // Framework assembly unification is expected for this deliberate compatibility probe.
                     ["CS1701"] = ReportDiagnostic.Suppress,
                 }));
